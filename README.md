@@ -33,7 +33,16 @@ I care about the things that matter when money moves: **correctness, idempotency
 
 `Payment orchestration & smart routing` `Authorization / capture / refunds` `PSP & acquirer integrations` `Webhooks & callbacks` `Reconciliation & settlement` `Ledger-based payouts` `Idempotency` `Retries & failover` `Transaction state machines`
 
-PSPs / wallets integrated: **Tabby · Apple Pay · STC Pay · Paymob** and more.
+### 🔌 Integrations I've Built
+
+| Category | Providers |
+|---|---|
+| 🏦 **Payment gateways / PSPs** | Telr · Paymob · CyberSource · PayU · TotalPay · MontyPay · Fiuu |
+| 📱 **Digital wallets** | Apple Pay · Google Pay · STC Pay |
+| 🧾 **Local payment methods** | SADAD (Saudi Arabia) |
+| 🛍️ **BNPL** | Tabby |
+
+…and more, across the **UAE, Saudi Arabia, Egypt, India and Southeast Asia** — cards, 3-D Secure, tokenization, refunds, webhooks and settlement reconciliation.
 
 ## 🛠️ Tech Stack
 
@@ -85,4 +94,3 @@ AWS: EC2 · S3 · RDS · IAM · CloudWatch · CloudTrail · VPC
 <p align="center">
   📫 <b>Hiring for a backend or payments role?</b> Reach me on <a href="https://www.linkedin.com/in/raviteja-pegada/">LinkedIn</a> or at <a href="mailto:pegadaraviteja225@gmail.com">pegadaraviteja225@gmail.com</a> — I usually reply within a day.
 </p>
-

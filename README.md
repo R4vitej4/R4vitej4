@@ -80,15 +80,9 @@ AWS: EC2 · S3 · RDS · IAM · CloudWatch · CloudTrail · VPC
 
 [![AWS Certified Cloud Practitioner](https://img.shields.io/badge/AWS%20Certified-Cloud%20Practitioner-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=white)](https://www.credly.com/badges/8fdd95d7-e2bc-4311-b302-cdbf8ee71302/public_url)
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=R4vitej4&show_icons=true&hide_border=true&count_private=true" alt="GitHub stats"/>
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=R4vitej4&layout=compact&hide_border=true" alt="Top languages"/>
-</p>
-
 ---
 
 <p align="center">
   📫 <b>Hiring for a backend or payments role?</b> Reach me on <a href="https://www.linkedin.com/in/raviteja-pegada/">LinkedIn</a> or at <a href="mailto:pegadaraviteja225@gmail.com">pegadaraviteja225@gmail.com</a> — I usually reply within a day.
 </p>
+

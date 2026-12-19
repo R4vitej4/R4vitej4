@@ -13,7 +13,7 @@
 
 ## 👨‍💻 About Me
 
-Backend engineer with **4+ years** building and running **payment platforms** in production. At **Vallwork** I own the **payment orchestration platform end to end** — the layer that routes every transaction from **200+ merchants** to the right PSP / acquirer and takes care of retries, failover, webhooks, reconciliation and settlement.
+Backend engineer with **4+ years** building and running **payment platforms** in production. In my current role I own the **payment orchestration platform end to end** — the layer that routes every transaction from **200+ merchants** to the right PSP / acquirer and takes care of retries, failover, webhooks, reconciliation and settlement.
 
 I care about the things that matter when money moves: **correctness, idempotency, failure recovery and observability**.
 
@@ -25,15 +25,9 @@ I care about the things that matter when money moves: **correctness, idempotency
 | 🏪 **200+ merchants** | live on the platform across multiple PSPs |
 | 📉 **35% fewer stuck transactions** | via automated status checks, smart retries and reconciliation |
 | 🚑 **30% lower MTTR** | through better logging, CloudWatch alerting and runbooks |
-| ⚡ **40% lower API latency** | through indexing and query optimisation (TSIM) |
-| 🔌 **500+ merchant integrations** | delivered at Telr, with a **+3% payment success rate** |
+| ⚡ **40% lower API latency** | through indexing and query optimisation |
+| 🔌 **500+ merchant integrations** | delivered, with a **+3% payment success rate** |
 | 🔄 **Node.js → Spring Boot** | currently leading the migration to Java microservices |
-
-## 💼 Experience
-
-- **Software Development Engineer – Payments Platform**, Vallwork Tech · *Sep 2024 – Present (Remote)*
-- **Software Development Engineer**, TSIM Communication · *Feb 2024 – Sep 2024 (Mumbai)*
-- **Software Development Engineer**, Telr Payment Solutions · *Oct 2022 – Feb 2024*
 
 ## 💳 Payments Domain
 

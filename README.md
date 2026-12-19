@@ -1,279 +1,100 @@
 <h1 align="center">Hi 👋, I'm Raviteja Pegada</h1>
-
-<h3 align="center">
-Java Backend Engineer • Payments • Distributed Systems • Cloud
-</h3>
+<h3 align="center">Senior Backend Engineer · Java / Spring Boot · Node.js · AWS · Payment Orchestration</h3>
 
 <p align="center">
-   <a href="https://raviteja.pegada.in">
-    <img src="https://img.shields.io/badge/Portfolio-pegada.in-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
-  </a>
-  <a href="https://www.linkedin.com/in/raviteja-pegada/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="mailto:pegadaraviteja225@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
+  <a href="https://www.linkedin.com/in/raviteja-pegada/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:pegadaraviteja225@gmail.com"><img src="https://img.shields.io/badge/Email-pegadaraviteja225%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <img src="https://img.shields.io/badge/Open%20to-New%20Roles-2EA44F?style=for-the-badge" alt="Open to new roles"/>
 </p>
+
+> 🟢 **Open to opportunities** — Backend / Senior Backend / Payments Engineer roles · India (Hyderabad, Bengaluru, Pune, Gurugram…), **Remote**, or **relocation abroad** (visa sponsorship) · Notice period: 2 months
 
 ---
 
 ## 👨‍💻 About Me
 
-I'm a **Java-first Backend Engineer** with 4+ years of experience building backend services and payment workflows.
+Backend engineer with **4+ years** building and running **payment platforms** in production. At **Vallwork** I own the **payment orchestration platform end to end** — the layer that routes every transaction from **200+ merchants** to the right PSP / acquirer and takes care of retries, failover, webhooks, reconciliation and settlement.
 
-My work focuses on systems where **correctness, reliability, performance, and traceability** matter — particularly payment processing, transaction workflows, payouts, reconciliation, APIs, and cloud-backed services.
+I care about the things that matter when money moves: **correctness, idempotency, failure recovery and observability**.
 
-I enjoy working from **class-level design to distributed system architecture**, understanding failure modes, and building services that remain understandable in production.
+## ⚡ Impact at a Glance
 
-Currently focused on growing deeper in:
+| | |
+|---|---|
+| 💳 **50K+ transactions/day** | processed through the orchestration platform I own |
+| 🏪 **200+ merchants** | live on the platform across multiple PSPs |
+| 📉 **35% fewer stuck transactions** | via automated status checks, smart retries and reconciliation |
+| 🚑 **30% lower MTTR** | through better logging, CloudWatch alerting and runbooks |
+| ⚡ **40% lower API latency** | through indexing and query optimisation (TSIM) |
+| 🔌 **500+ merchant integrations** | delivered at Telr, with a **+3% payment success rate** |
+| 🔄 **Node.js → Spring Boot** | currently leading the migration to Java microservices |
 
-- Java & Spring Boot
-- Distributed Systems
-- Payment Infrastructure
-- System Design
-- AWS & Cloud Architecture
-- Event-Driven Systems
-- Observability & Production Engineering
-- AI-assisted software engineering
+## 💼 Experience
 
----
+- **Software Development Engineer – Payments Platform**, Vallwork Tech · *Sep 2024 – Present (Remote)*
+- **Software Development Engineer**, TSIM Communication · *Feb 2024 – Sep 2024 (Mumbai)*
+- **Software Development Engineer**, Telr Payment Solutions · *Oct 2022 – Feb 2024*
 
-## 💳 Payments & FinTech
+## 💳 Payments Domain
 
-My strongest domain experience is **payment infrastructure and transaction processing**.
+`Payment orchestration & smart routing` `Authorization / capture / refunds` `PSP & acquirer integrations` `Webhooks & callbacks` `Reconciliation & settlement` `Ledger-based payouts` `Idempotency` `Retries & failover` `Transaction state machines`
 
-Areas I've worked with include:
+PSPs / wallets integrated: **Tabby · Apple Pay · STC Pay · Paymob** and more.
 
-- Payment authorization and capture
-- Refund workflows
-- Transaction state management
-- Payment Service Provider integrations
-- Webhooks and callbacks
-- Payment status reconciliation
-- Ledger-based payout workflows
-- Merchant balances and virtual accounts
-- Idempotency
-- Retry handling
-- Concurrency
-- Failure recovery
-- API contract management
+## 🛠️ Tech Stack
 
-I've worked with PSP integrations including:
-
-- Paymob
-- Tabby
-- Apple Pay
-- STC Pay
-
----
-
-## ⚡ Engineering Impact
-
-Some production improvements I've worked on:
-
-- **35% improvement in peak payment throughput** through safer processing, Redis-backed queues, retries and concurrency-aware workflows.
-- **40% reduction in average API latency** through database indexing and query optimization.
-- Improved reliability of payment workflows through **idempotency, retries, state-aware processing and failure-path handling**.
-- Supported production payment systems using **CloudWatch, logs, transaction states and deployment context** for troubleshooting and observability.
-
----
-
-## 🛠️ Core Technology Stack
-
-### Java Backend
-
+**Backend**
 <p>
-  <img src="https://img.shields.io/badge/Java-17-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Spring%20MVC-6DB33F?style=flat-square&logo=spring&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Spring%20Data%20JPA-6DB33F?style=flat-square&logo=spring&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Hibernate-59666C?style=flat-square&logo=hibernate&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white"/>
+<img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
+<img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/>
+<img src="https://img.shields.io/badge/Hibernate-59666C?style=flat-square&logo=hibernate&logoColor=white"/>
+<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white"/>
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
+<img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white"/>
 </p>
 
-- Java
-- Spring Boot
-- Spring MVC
-- Spring Data JPA
-- Hibernate
-- Maven
-- REST APIs
-- Webhooks
-- Authentication & Authorization
-- API Design
-- Exception Handling
-- Transaction Management
+**Messaging & Data**
+<p>
+<img src="https://img.shields.io/badge/Apache%20Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white"/>
+<img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white"/>
+<img src="https://img.shields.io/badge/BullMQ-E0234E?style=flat-square"/>
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
+<img src="https://img.shields.io/badge/Elasticsearch-005571?style=flat-square&logo=elasticsearch&logoColor=white"/>
+</p>
+
+**Cloud & DevOps**
+<p>
+<img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white"/>
+<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
+<img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white"/>
+<img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black"/>
+</p>
+
+AWS: EC2 · S3 · RDS · IAM · CloudWatch · CloudTrail · VPC
+
+## 🏗️ What I'm Good At
+
+- Designing **fault-tolerant, idempotent** payment flows (retries, distributed locks, state machines)
+- **Event-driven microservices** with Kafka and Redis-backed queues
+- **API design**, LLD / HLD, SOLID and design patterns
+- **Production ownership** — monitoring, alerting, incident response and root-cause analysis on AWS
+- **AI-assisted engineering** with Claude, Cursor and Codex for faster delivery and code review
+
+## 🏅 Certification
+
+[![AWS Certified Cloud Practitioner](https://img.shields.io/badge/AWS%20Certified-Cloud%20Practitioner-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=white)](https://www.credly.com/badges/8fdd95d7-e2bc-4311-b302-cdbf8ee71302/public_url)
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=R4vitej4&show_icons=true&hide_border=true&count_private=true" alt="GitHub stats"/>
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=R4vitej4&layout=compact&hide_border=true" alt="Top languages"/>
+</p>
 
 ---
 
-### Distributed Systems & Messaging
-
-- Microservices
-- Event-driven architecture
-- Kafka
-- Redis
-- BullMQ
-- Asynchronous processing
-- Queue-based processing
-- Distributed locking
-- Idempotency
-- Retry strategies
-- Concurrency
-- Transaction state machines
-- Fault-tolerant workflows
-
----
-
-### Databases & Data
-
-- MySQL
-- PostgreSQL
-- Redis
-- SQL
-- Database indexing
-- Query optimization
-- Data modeling
-- Transactions
-- Caching
-- Consistency
-
----
-
-### Cloud & DevOps
-
-- AWS
-  - EC2
-  - S3
-  - RDS
-  - IAM
-  - CloudWatch
-  - CloudTrail
-  - VPC
-- Docker
-- Kubernetes
-- GitHub Actions
-- CI/CD
-- Linux
-- Production debugging
-- Observability
-
----
-
-### Node.js & Frontend
-
-Although Java is my primary backend stack, I also have experience building and integrating systems using:
-
-- Node.js
-- Express.js
-- TypeScript
-- JavaScript
-- React
-- Next.js
-- REST APIs
-- Webhooks
-- BullMQ
-
----
-
-## 🤖 AI-Assisted Engineering
-
-I actively use modern AI development tools to improve engineering productivity and explore AI-powered applications.
-
-### Tools
-
-- Claude
-- Cursor
-- OpenAI / Codex
-- AI coding agents
-- LLM-assisted debugging
-- AI-assisted code review
-- Prompt engineering
-- Developer workflow automation
-
-### Exploring
-
-- AI agents
-- Agentic workflows
-- RAG systems
-- LLM applications
-- AI-powered developer tools
-- Workflow automation
-
-I treat AI as an engineering tool rather than a replacement for understanding the underlying system.
-
----
-
-## 🏗️ System Design & Architecture
-
-I'm actively developing deeper expertise in designing scalable backend systems.
-
-Areas I study and apply:
-
-- Requirements analysis
-- API design
-- Low-Level Design (LLD)
-- High-Level Design (HLD)
-- SOLID principles
-- Design patterns
-- Microservices
-- Event-driven architecture
-- Caching
-- Load balancing
-- Database scaling
-- Message queues
-- Distributed systems
-- Fault tolerance
-- Observability
-- Rate limiting
-- Idempotency
-- Consistency
-- Concurrency
-
----
-
-## 📚 Currently Learning
-
-I'm currently focused on becoming stronger as a **Java Backend + Distributed Systems Engineer**.
-
-### Java
-
-- Advanced Java
-- Concurrency
-- JVM fundamentals
-- Collections
-- Multithreading
-- Performance
-
-### Spring
-
-- Spring Boot
-- Spring Security
-- Spring Data
-- Transactions
-- Application architecture
-
-### Distributed Systems
-
-- Kafka
-- Event-driven systems
-- Distributed transactions
-- Consistency
-- Reliability patterns
-- Scalability
-- Observability
-
-### Cloud
-
-- AWS
-- Cloud architecture
-- Kubernetes
-- CI/CD
-- Production engineering
-
-### System Design
-
-- LLD
-- HLD
-- Design patterns
-- Real-world architecture case studies
+<p align="center">
+  📫 <b>Hiring for a backend or payments role?</b> Reach me on <a href="https://www.linkedin.com/in/raviteja-pegada/">LinkedIn</a> or at <a href="mailto:pegadaraviteja225@gmail.com">pegadaraviteja225@gmail.com</a> — I usually reply within a day.
+</p>
